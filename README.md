@@ -154,7 +154,7 @@ const EmbeddedEngineer_t sazzad = {
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="linkedin.com/in/sazzadhossaineee">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://sazzadeee.github.io">
