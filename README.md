@@ -137,9 +137,10 @@ const EmbeddedEngineer_t sazzad = {
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sazzadeee&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=38BDF8" alt="Sazzad's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sazzadeee&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=sazzadeee&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=38BDF8" alt="Sazzad's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sazzadeee&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981" alt="Top Languages" />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sazzadeee&theme=tokyonight&hide_border=true&background=0D1117&ring=10B981&fire=38BDF8&currStreakLabel=10B981" alt="GitHub Streak" />
